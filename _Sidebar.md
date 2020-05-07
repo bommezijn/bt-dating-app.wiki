@@ -1,21 +1,21 @@
 ## **[Home](../wiki)**
 
 ## Backend
-+ [Week 1](wiki/Backend-Week-1)
-+ [Week 2](../test)
-+ [Week 3](../test)
-+ [Week 4](../test)
++ [Week 1](../wiki/Backend-Week-1)
++ [Week 2](../wiki)
++ [Week 3](../wiki)
++ [Week 4](../wiki)
 
 ## frontend
-+ [Week 1](../test)
-+ [Week 2](../test)
-+ [Week 3](../test)
-+ [Week 4](../test)
++ [Week 1](../wiki)
++ [Week 2](../wiki)
++ [Week 3](../wiki)
++ [Week 4](../wiki)
 
 ## Project Tech
 + [Week 1](../wiki/Project-Tech-Week-1)
-+ [Week 2](../test)
-+ [Week 3](../test)
++ [Week 2](../wiki)
++ [Week 3](../wiki)
 + [Week 4](../test)
 
 [Sources](./Sources)
