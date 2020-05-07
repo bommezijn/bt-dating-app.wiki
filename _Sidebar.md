@@ -13,7 +13,7 @@
 + [Week 4](../test)
 
 ## Project Tech
-+ [Week 1](wiki/Project-Tech-Week-1)
++ [Week 1](../wiki/Project-Tech-Week-1)
 + [Week 2](../test)
 + [Week 3](../test)
 + [Week 4](../test)
