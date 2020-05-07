@@ -1,11 +1,11 @@
 ## To Do assignments
 
-- [ ] [Markdown tutorial until 'Congratulations'](https://www.markdowntutorial.com/).
+- [x] [Markdown tutorial until 'Congratulations'](https://www.markdowntutorial.com/).
 - [ ] [Katacoda Learn Git](https://www.katacoda.com/courses/git).
 
 ----
-## Markup Language
-
+## Markup Language  
+Interactive markup tutorial to teach people the fundamentals of markdown. Did learn a new thing about markdown and that is the soft break with two spaces.
 ## Katacoda Learn Git
 
 # Homework
