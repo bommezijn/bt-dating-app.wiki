@@ -3,6 +3,10 @@ Sources that have been used for the dating app.
 ### setup wiki
 * [ajitpradhan27. (2015, 3 juni). Angular Wiki. Geraadpleegd op 7 mei 2020, van Angular Wiki](https://github.com/angular/angular.js/wiki)
 * [Oosterbaan, F. (2020, 14 april). Femke-ooster/dating-app. Geraadpleegd op 7 mei 2020, van Bronnen](https://github.com/Femke-ooster/dating-app/wiki/Bronnen)
+* [relu91. (2020, March 19). Username mentions on GitHub Wiki Pages · Issue #205 · isaacs/github. Retrieved May 7, 2020, from https://github.com/isaacs/github/issues/205](https://github.com/isaacs/github/issues/205)
+
+   A roundabout way to mention an account on Github (looks like a mention but isn't a mention).
+* Empty line
 
 
 
