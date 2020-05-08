@@ -85,8 +85,14 @@ Research existing dating (matching) sites and create an overview of the characte
 ### Styleguide
 ** As visual as possible**
 
-- [ ] Logo(s)
-- [ ] Color Palette(s)
-- [ ] Fonts
-- [ ] Icons
-- [ ] Visuals and photography
+- [x] Logo(s)
+- [x] Color Palette(s)
+- [x] Fonts
+- [x] Icons
+- [x] Visuals and photography
+
+https://www.figma.com/file/3XDH77IewRk0QI0NLMCHmP/StyleGuide-Dating-App?node-id=0%3A1
+![Logos](https://user-images.githubusercontent.com/13199349/81391615-aebe2f00-911d-11ea-90f5-8c586d96aa13.png)
+![Visuals](https://user-images.githubusercontent.com/13199349/81391630-b382e300-911d-11ea-8638-7a48cf239eed.png)
+![Fonts](https://user-images.githubusercontent.com/13199349/81391645-b7af0080-911d-11ea-96e4-7ee744492d82.png)
+![Colours](https://user-images.githubusercontent.com/13199349/81391650-b978c400-911d-11ea-91e6-c76757d266e0.png)
