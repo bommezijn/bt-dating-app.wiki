@@ -37,3 +37,9 @@
 ----
 
 (Installed express with nodemon so I don't have to restart the damn server)[https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/skeleton_website]
+
+----
+
+## Comments about this week
+
+Assignments were doable and understandable after reading into it and helped me progress through express which I have been stuck on in the past.
