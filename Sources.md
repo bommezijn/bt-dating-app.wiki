@@ -16,6 +16,7 @@ https://brandpalettes.com/bumble-color-codes/
 https://bumble.com/app/
 https://bumble.com/nl/guidelines
 
+https://www.reddit.com/r/identifythisfont/comments/b35d90/the_font_used_by_the_bumble_app/
 
 
 
