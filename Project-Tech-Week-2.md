@@ -7,6 +7,7 @@
 The skeleton of a job story/
 When `[a situation]`, I want to `[motivation/needs]`, so I `[can outcome]`.
 
+**My idea for the job stories is looking at the most interactive parts of a dating app, which is either swiping on the potential matches or chatting. But the most fun is in chatting because this is like the biggest brain cracker 'How am I going to score that girl's number' as an example. Hence I will focus on chatting and finding connections between both users and thus make sure that the user makes the most of a match.**
 
 1. When I am starting a new chat, I want the platform to present me shared topics, So I can start a conversation about said topics.
 
