@@ -24,7 +24,8 @@ https://www.elitedating.nl
 https://www.elitedating.nl/static/affinitas-runway-ng-master-806/images/locale/nl_NL/logo.svg
 https://www.datingsitekeuze.nl/blog/beste-dating-apps/
 
-
+### Backend week 1
+https://expressjs.com/en/guide/writing-middleware.html
 
 
 ----
