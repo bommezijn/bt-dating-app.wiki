@@ -8,6 +8,17 @@ Sources that have been used for the dating app.
    A roundabout way to mention an account on Github (looks like a mention but isn't a mention).
 * Empty line
 
+### Style guide (MOET NOG APA en Link van maken)
+https://brandpalettes.com/tinder-color-codes/
+https://tinder.com/app/recs
+
+https://brandpalettes.com/bumble-color-codes/
+https://bumble.com/app/
+https://bumble.com/nl/guidelines
+
+
+
+
 
 
 
