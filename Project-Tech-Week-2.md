@@ -14,4 +14,4 @@ When I'm exploring the possible matches, I want to be able to bookmark matches, 
 
 When I'm running out of conversation topics, I want to be able to request a topic, so I can spark a good conversation
 
-[*See sources](bt-dating-app/wiki/sources)
+[* See sources](../wiki/sources)
