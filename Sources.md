@@ -27,6 +27,9 @@ https://www.datingsitekeuze.nl/blog/beste-dating-apps/
 ### Backend week 1
 https://expressjs.com/en/guide/writing-middleware.html
 
+### Project Tech week 2
+Creating job stories
+https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
 
 ----
 APA references created by [Scribbr](https://www.scribbr.nl/bronnengenerator/apa/#/).
