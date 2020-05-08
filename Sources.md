@@ -15,11 +15,14 @@ https://tinder.com/app/recs
 https://brandpalettes.com/bumble-color-codes/
 https://bumble.com/app/
 https://bumble.com/nl/guidelines
-
+https://brandfolder.com/bumble
 https://www.reddit.com/r/identifythisfont/comments/b35d90/the_font_used_by_the_bumble_app/
 
+https://mstorage-eu1.badoocdn.com/staff.press.resources/c_2O24TBB4aQ6IM44KE3Q8m4e.lRhYUIfG7rHJnp54zpRV8Wl4yCeGiQ/badoo_brand_bible_Badoo_Brand_Bible.pdf
 
-
+https://www.elitedating.nl
+https://www.elitedating.nl/static/affinitas-runway-ng-master-806/images/locale/nl_NL/logo.svg
+https://www.datingsitekeuze.nl/blog/beste-dating-apps/
 
 
 
