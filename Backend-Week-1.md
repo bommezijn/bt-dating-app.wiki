@@ -3,7 +3,7 @@
 - [x] 1. Create boilerplate
 - [x] 2. Install a package (google-auth-library) (don't forget to download the Service Account Credentials JSON)[https://github.com/googleapis/google-auth-library-nodejs#download-your-service-account-credentials-json-file]
 - [x] 3. improve *dev experience* (install nodemon)
-- [ ] 4. Create runscripts (run, serve, build)
+- [x] 4. Create runscripts (run, serve, build)
 
 
 ## Q/A Ask yourself upon completion:
@@ -18,19 +18,21 @@
 
 # Serve
 - [x] 1. Create a server (with express) (`npx express-generator`)
-- [ ] 2. Create multiple routes
-- [ ] 3. If route does not exist respond with 404
-- [ ] 4. Serve  static files. (JS, CSS, IMG)
+- [x] 2. Create multiple routes
+- [x] 3. If route does not exist respond with 404
+- [x] 4. Serve  static files. (JS, CSS, IMG)
 
-## Q/A Ask yourself upon completion:
+## Q/A Ask yourself upon completion:   
 * **How does the `app instance` work? What makes it possible you can do things like `app.get`  or `app.listen`?**
-*xx*
-* **What are the `req` and `res` parameters?**
-*xx*
-* **What are the differences between global and local dependencies?**
-*xx*
-* **The confusing part is that your laptop is both the client and the server. It's a `local development` environment.**
-*xx*
+  
+  *From reading the express documentation   the `app` object denotes the express application, this way it creates an instance of the `express()`. This in turn creates the application which is a top-level function that is exported by the express module which we called in with npm.   And because it is a function we can invoke methods such ass `/listen` and `.get`*.
+
+* **What are the `req` and `res` parameters?**   
+
+  *`req` and `res` are HTTP Request and HTTP Response to the middleware function. The naming of these args is purely a convention.*
+* **The confusing part is that your laptop is both the client and the server. It's a `local development` environment.**.   
+
+  *The confusing part for most people I guess is that your laptop is running a server via the command line while 'deploying' your pages. That is why it is called local development, you are developing in a local environment unaffected by the big bad internet*.
 
 ----
 
