@@ -1,3 +1,7 @@
+# Assignments
+
+This went pretty smooth as I had some experience with CLI. Was stuck for a bit on removing directory with a file in it as the tutorial asked for a specific command to be run twice instead of for example go crazy with `rm -rf PATH`.
+
 # Homework
 
 ## 1. Write, sketch and design
@@ -15,6 +19,7 @@ When `[a situation]`, I want to `[motivation/needs]`, so I `[can outcome]`.
 
 3. When I am scrolling through my matches, I want to quickly glance at the shared interests, So I can have a quick overview of why we could've possibly matched.
 
+After discussing my job stories with a great friend of mine I switched packages (from Twillio chat to firebase with its extensive documentation and examples).
 
 
 [* See sources](../wiki/sources)
