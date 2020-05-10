@@ -5,12 +5,12 @@
 
 ----
 ## Markup Language  
-Interactive markup tutorial to teach people the fundamentals of markdown. Did learn a new thing about markdown and that is the soft break with two spaces.
+Interactive markup tutorial to teach people the fundamentals of markdown. Did learn a new thing about markdown, and that is the soft break with two spaces.
 
 ![image](https://user-images.githubusercontent.com/13199349/81326020-7412b300-9099-11ea-9c27-f73ad5b0690d.png)
 
 ## Katacoda Learn Git
-Three areas of Git: _Working Directory_,_Staging Area_,_Repository_.  
+There are three areas of Git: _Working Directory_,_Staging Area_,_Repository_.  
 Moving files/directories from area to area are called promoting.  
 `git add <file | directory>` adds the files to the staging area.  
 `git commit -m "Your Commit Message"` adds the files to the staging area.  
@@ -22,6 +22,8 @@ Basics of git commit via command line. Learning the CLI before using a GUI helps
 ## Ideas
 
 ## Github - Octocat
+
+Followed the getting started Octocat assignment, it was doable, mainly because I have some prior experience with Git and Github. I was stuck on assignment seven because of how Github worded that assignment about finding/creating a file. But in all honesty, I prefer to use Gitkraken or Git via VS Code to do all the 'working' and check or create issues via the web interface of Github.
 
 ## Research
 Research existing dating (matching) sites and create an overview of the characteristics. The goal is to perform a contextual analysis that gives me inspiration, insights, and design patterns that I can use in my project.
