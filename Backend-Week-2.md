@@ -1,12 +1,35 @@
 # Playground
 
 ## [Express.js (Workshopper)](https://github.com/azat-co/expressworks)
+  Didn't get it to work because of node not recognizing the `expressworks` command.
 
 ## [Frontend vs Backend (article)](https://zellwk.com/blog/frontend-vs-backend/)
+The story of a guy that was shocked that it was hard to learn backend eventhough it also was javascript.  
+The way how he explained the difference of frontend and backend is pretty smart IMO.
+> * Frontend is about perception   
+> * Backend is about communication   
+  -zellwk, 24-7-2019, https://zellwk.com/blog/frontend-vs-backend/
+
+![](https://zellwk.com/images/2019/frontend-vs-backend/server.png)
+This is what zellwk means with backend, the communication layer between the frontend and the database (or API).
+
+With frontend, you have to think about how it is perceived while with backend you have to think differently, it has to work and it should communicate with the other side.
+Zellwk's biggest advice is *Don't assume you know anything about what you're learning*
 
 ## [Unfurl (tool)](https://dfir.blog/unfurl/)
+![image](https://user-images.githubusercontent.com/13199349/81546105-2a1c1c80-937a-11ea-8174-2c5dcd27f603.png)
+A tool that explodes the link into different sections, when selecting + hovering a block it will give you a short desciption what that part is / does.
 
-## [Video about request and response](https://www.youtube.com/watch?v=IRQd5DZRRvg)
+[Video about request and response by Danny de Vries](https://www.youtube.com/watch?v=IRQd5DZRRvg)
+To show the visual elements of a page in the browser, the browser requires the resources. This it gets by asking the server to give it to the browser. This is called a request, the receiving part is calledd a response. 
+
+This happens over HTTP. This is good for textual and image resources. it uses a URL(Universal Resource Locator) to reference to the web resource. In the diagram below from the [Youtube video from Danny de Vries](https://www.youtube.com/watch?v=IRQd5DZRRvg) it explains all the facets of an URL. 
+
+![Blow-out diagram of an URL](https://user-images.githubusercontent.com/13199349/81546872-4a001000-937b-11ea-869c-f8f8a1bda84f.png)
+
+A search term, will be a query in the URL, for example Google adds a query when you search for a term
+> `https://www.google.com/search?q=backend&`
+
 
 # Assignments
 
