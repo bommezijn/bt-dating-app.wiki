@@ -13,6 +13,11 @@ When `[a situation]`, I want to `[motivation/needs]`, so I `[can outcome]`.
 
 **My idea for the job stories is looking at the most interactive parts of a dating app, which is either swiping on the potential matches or chatting. But the most fun is in chatting because this is like the biggest brain cracker 'How am I going to score that girl's number' as an example. Hence I will focus on chatting and finding connections between both users and thus make sure that the user makes the most of a match.**
 
+_update 11-5-20_
+**Another idea would be to be the core of a dating app. When you signed in on a dating app, you would want to read the data to start swiping and matching**
+
+0. When I just signed in the dating app, I want to see the people that fit my preferences, So I can join the meat market and find my potential match or possibly something more.
+
 1. When I am starting a new chat, I want the platform to present me shared topics, So I can start a conversation about said topics.
 
 2. When I am chatting with a match, I want to see whether they read it or not, So I don’t have to guess if they ghost me.
