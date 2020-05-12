@@ -26,5 +26,6 @@ _update 11-5-20_
 
 After discussing my job stories with a great friend of mine I switched packages (from Twillio chat to firebase with its extensive documentation and examples).
 
+[See static page](https://dewarian.github.io/bt-dating-app/)
 
 [* See sources](../wiki/sources)
