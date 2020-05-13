@@ -28,4 +28,4 @@ After discussing my job stories with a great friend of mine I switched packages 
 
 [See static page](https://dewarian.github.io/bt-dating-app/)
 
-[* See sources](../wiki/sources)
+[* See sources](../wiki/Sources)
