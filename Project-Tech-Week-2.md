@@ -6,6 +6,10 @@ This went pretty smooth as I had some experience with CLI. Was stuck for a bit o
 
 ## 1. Write, sketch and design
 
+### Wireframe
+
+### Wireflow
+
 ## Write down Job Stories
 
 The skeleton of a job story/

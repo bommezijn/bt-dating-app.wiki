@@ -47,6 +47,10 @@ With the assignment templating, I will learn more in-depth about how to use the 
 
 1. Try out a couple of templating engines such as pug, ejs, or handlebars. Pick one with your team and install it in your project.
 
+----
+in the gh-pages repo I switched the _view engine_ to ejs.
+
+
 2. Then, instead of responding with HTML files (previous week), create views and try to render a page using the templating engine.
 
 3. Render dynamic data using your templating engine.
