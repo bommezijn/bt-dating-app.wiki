@@ -41,6 +41,16 @@ Learn about URL's, Queries, and parameters to do some dynamic routing.
 
 [See express.js routing for documentation about routing](https://expressjs.com/en/guide/routing.html)
 
+----
+
+I got it working with an example from digitalocean about receiving images based on the URL you are giving it.
+
+17 mei  
+https://www.digitalocean.com/community/tutorials/nodejs-res-object-in-expressjs
+https://expressjs.com/en/api.html#res.type
+https://www.hostingadvice.com/how-to/nodejs__dirname/
+https://github.com/broofa/mime#mimelookuppath
+
 ## Templating
 
 With the assignment templating, I will learn more in-depth about how to use the templating engine, for example, dynamically render data and create components and partials for the application.
