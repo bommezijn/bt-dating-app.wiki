@@ -56,7 +56,20 @@ There are a few extensions I install instantaneously when I get a fresh copy of 
 ... My themes
 ![image](https://user-images.githubusercontent.com/13199349/82724940-d397d200-9cd9-11ea-89d8-07ee2b065c1a.png)
 
+Top favourite themes
+| place  | name  |
+|---|---|
+| 1  |  [laserwave](https://marketplace.visualstudio.com/items?itemName=jaredkent.laserwave) |
+| 2  |  [folabelle](https://marketplace.visualstudio.com/items?itemName=cooproton.folabelle) |
+| 3  |  [morgan.codes *](https://marketplace.visualstudio.com/items?itemName=morgan-codes.morgan-codes-vscode-theme) |
+| 4  |  [Material theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-community-material-theme) |
+| honorable  | [Nord](https://marketplace.visualstudio.com/items?itemName=arcticicestudio.nord-visual-studio-code)  |
+
+* [Morgan](morgan.codes) is a great developer, really into her aesthetics!
+
 ## My chaotic editor with ESLint
+
+I prefer my editor not to be too dark that I cannot read anything but also not be too bright as that feels like stabbing my eyes with knives.
 ![image](https://user-images.githubusercontent.com/13199349/82724843-2cb33600-9cd9-11ea-921a-9ac6fa04122a.png)
 
 [* See sources](../wiki/Sources)
