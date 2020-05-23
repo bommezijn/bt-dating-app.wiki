@@ -72,4 +72,4 @@ Top favourite themes
 I prefer my editor not to be too dark that I cannot read anything but also not be too bright as that feels like stabbing my eyes with knives.
 ![image](https://user-images.githubusercontent.com/13199349/82724843-2cb33600-9cd9-11ea-921a-9ac6fa04122a.png)
 
-[* See sources](../wiki/Sources)
+[* See sources](../wiki/Sources#project-tech-week-4)
