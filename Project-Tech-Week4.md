@@ -69,7 +69,11 @@ Top favourite themes
 
 ## My chaotic editor with ESLint
 
-I prefer my editor not to be too dark that I cannot read anything but also not be too bright as that feels like stabbing my eyes with knives.
+I prefer my editor not to be too dark that I cannot read anything but also not be too bright as that feels like stabbing my eyes with knives. Also when I am not working within a folder, VSCode's statusbar will be a yellow hue.
+
+### Within workspace (folder)
 ![image](https://user-images.githubusercontent.com/13199349/82724843-2cb33600-9cd9-11ea-921a-9ac6fa04122a.png)
+### Outside a folder
+![image](https://user-images.githubusercontent.com/13199349/82725472-7b62cf00-9cdd-11ea-8822-db820c16936b.png)
 
 [* See sources](../wiki/Sources#project-tech-week-4)
