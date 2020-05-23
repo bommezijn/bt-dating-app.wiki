@@ -65,7 +65,7 @@ Top favourite themes
 | 4  |  [Material theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-community-material-theme) |
 | honorable  | [Nord](https://marketplace.visualstudio.com/items?itemName=arcticicestudio.nord-visual-studio-code)  |
 
-* [Morgan](morgan.codes) is a great developer, really into her aesthetics!
+> [Morgan](morgan.codes) is a great developer, really into her aesthetics!
 
 ## My chaotic editor with ESLint
 
