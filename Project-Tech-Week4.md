@@ -53,4 +53,10 @@ There are a few extensions I install instantaneously when I get a fresh copy of 
 * **Color Highlight** _(visualizes the color you use)_
 * **Markdown All in One** _(live preview of the md file you editing)_
 
+... My themes
+![image](https://user-images.githubusercontent.com/13199349/82724940-d397d200-9cd9-11ea-89d8-07ee2b065c1a.png)
+
+## My chaotic editor with ESLint
+![image](https://user-images.githubusercontent.com/13199349/82724843-2cb33600-9cd9-11ea-921a-9ac6fa04122a.png)
+
 [* See sources](../wiki/Sources)
