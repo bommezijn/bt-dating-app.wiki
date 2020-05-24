@@ -13,9 +13,9 @@
 + [Week 4](../wiki)
 
 ## Project Tech
-+ [Week 1](../wiki/Project-Tech-Week-1)
-+ [Week 2](../wiki/Project-Tech-Week-2)
-+ [Week 3](../wiki)
-+ [Week 4](../wiki/Project-Tech-Week4)
++ [Research](../wiki/Project-Tech-Week-1)
++ [Job Stories](../wiki/Project-Tech-Week-3)
++ [Requirements List](../wiki)
++ [Progressive Enchancement](../wiki/Project-Tech-Week4)
 
 [Sources](./Sources)
