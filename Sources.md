@@ -44,7 +44,20 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 
 ### Project Tech week 2
 
+#### Progressive enhancement
 [Klement, A. (2013, November 13). 5 Tips For Writing A Job Story. Retrieved May 11, 2020, from https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9](https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9)
+
+[Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Retrieved 25 May 2020, from https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+
+[@thecodecrumbs. (2020, May 25). Login • Instagram. Retrieved 25 May 2020, from https://www.instagram.com/accounts/login/?next=/p/CAnXYgBji22/](https://www.instagram.com/accounts/login/?next=/p/CAnXYgBji22/)
+
+[Wikipedia contributors. (2020, May 11). Progressive enhancement - Wikipedia. Retrieved 25 May 2020, from https://en.wikipedia.org/wiki/Progressive_enhancement#Core_principles](https://en.wikipedia.org/wiki/Progressive_enhancement#Core_principles)
+
+[Johansson, L.M. (2019, July 5). 3 Layers of Progressive Enhancement. Retrieved 25 May 2020, from https://medium.com/@lunamayjohansson/3-layers-of-progressive-enhancement-84ec77424694](https://medium.com/@lunamayjohansson/3-layers-of-progressive-enhancement-84ec77424694)
+
+#### Progressive disclosure
+
+[Ortega, F. (2018, August 13). Progressive Disclosure: Looking for the Simple inside the Complex •. Retrieved 25 May 2020, from https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/](https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/)
 
 ### Project Tech Week 4
 

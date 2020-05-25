@@ -14,9 +14,9 @@
 
 ## Project Tech
 + [Research](../wiki/Project-Tech-Week-1)
++ [Progressive Enchancement & disclosure](../wiki/Project-Tech-Week-2)
 + [Job Stories](../wiki/Project-Tech-Week-3)
-+ [Job Stories](../wiki/wires.md)
++ [wireframes & wireflow](../wiki/wires.md)
 + [Requirements List](../wiki)
-+ [Progressive Enchancement](../wiki/Project-Tech-Week4)
 
 [Sources](./Sources)
