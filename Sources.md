@@ -57,6 +57,12 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 
 #### Progressive disclosure
 
+[Amsterdamtips. (2020, February 10). Train Tickets Netherlands［Photograph］. Retrieved from https://www.amsterdamtips.com/train-tickets-netherlands](https://www.amsterdamtips.com/train-tickets-netherlands)
+
+[Broodryk, W. (2019, May 15). The art of progressive disclosure in web design. Retrieved 25 May 2020, from https://webflow.com/blog/the-art-of-progressive-disclosure-in-web-design](https://webflow.com/blog/the-art-of-progressive-disclosure-in-web-design)
+
+[Mairin. (2017, July 27). Example user suggesting progressive disclosure ［Photograph］. Retrieved from https://github.com/openshift/origin/issues/15507](https://github.com/openshift/origin/issues/15507)
+
 [Ortega, F. (2018, August 13). Progressive Disclosure: Looking for the Simple inside the Complex •. Retrieved 25 May 2020, from https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/](https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/)
 
 ### Project Tech Week 4

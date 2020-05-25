@@ -46,4 +46,14 @@ progressive enhancement would be implemented by creating a solid frame of HTML, 
 
 > is an interaction technique that delays the appearance of advanced or little used options to reduce the number of errors and faciliate user learning
 > -Ortega, 2018
+
+Progressive disclosure is the art of removing complexity, simplifying and making the right choices to make a product as easy as possible for the user, while hiding semi-unrelated items for the eyes until navigating to the extra bits. An example of this would be the NS ticket machines.
+![](https://www.amsterdamtips.com/news/wp-content/uploads/2019/02/ns-ticket-machine-screen.jpg)
+
+At first glance at the machine you will not see all available options. First you get to pick between the four most important choices, then you proceed with the next step.
+
+Probably in my opinion the easiest way to explain **Progressive Disclosure** is the following; Only show necessary information at a point of interaction, remove or hide the more advanced interaction until the user actively searches for it.
+
+![](https://user-images.githubusercontent.com/799683/28683839-1e6314ca-72d0-11e7-98f6-0b99587635f0.png)
+
 [* See sources](../wiki/Sources#frontend-week-2)
