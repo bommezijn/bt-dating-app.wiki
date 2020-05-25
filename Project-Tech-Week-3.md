@@ -2,23 +2,25 @@
 
 This went pretty smooth as I had some experience with CLI. Was stuck for a bit on removing directory with a file in it as the tutorial asked for a specific command to be run twice instead of for example go crazy with `rm -rf PATH`.
 
-# Homework
+# Write, sketch and design
 
-## 1. Write, sketch and design
+## Feedback first version Job story
 
-### Wireframe
+>Hi Nathan, this job story gives you a very broad way of interpretation; on which part would you like to lay an emphasis? Make it more specific - say; "I want to be able to create a selection based on cooking preferences".. This way you make it more clear in which direction you'll be heading.
 
-### Wireflow
+>With respect to your code - I can't really give feedback since there isn't too much html!
+
+[Wireframe & wireflow](../wiki/wires.md)
 
 ## Write down Job Stories
 
 The skeleton of a job story/
 When `[a situation]`, I want to `[motivation/needs]`, so I `[can outcome]`.
 
-**My idea for the job stories is looking at the most interactive parts of a dating app, which is either swiping on the potential matches or chatting. But the most fun is in chatting because this is like the biggest brain cracker 'How am I going to score that girl's number' as an example. Hence I will focus on chatting and finding connections between both users and thus make sure that the user makes the most of a match.**
-
-_update 11-5-20_
+_update 11-5-20_  
 **Another idea would be to be the core of a dating app. When you signed in on a dating app, you would want to read the data to start swiping and matching**
+
+My idea for the job stories is looking at the most interactive parts of a dating app, which is either swiping on the potential matches or chatting. But the most fun is in chatting because this is like the biggest brain cracker 'How am I going to score that girl's number' as an example. Hence I will focus on chatting and finding connections between both users and thus make sure that the user makes the most of a match.
 
 0. When I just signed in the dating app, I want to see the people that fit my preferences, So I can join the meat market and find my potential match or possibly something more.
 
