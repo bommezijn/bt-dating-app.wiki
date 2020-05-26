@@ -76,4 +76,18 @@ I prefer my editor not to be too dark that I cannot read anything but also not b
 ### Outside a folder
 ![image](https://user-images.githubusercontent.com/13199349/82725472-7b62cf00-9cdd-11ea-8822-db820c16936b.png)
 
+# Requirements List
+
+Requirements for the job story
+> `When` I just signed in the dating app, `I want to` set my preferences to show people that fit my taste in movie genres and miscellaneous dating settings, `So I can` join the meat market and find my potentional match or possibly something more.
+
+|   | Must  | Should  | Could  | Won't  |
+|---|---|---|---|---|
+| 1 | Set preferences  |   |   |   |
+| 2 | Set minimum age |   |   |   |
+| 3 | Set maximum age  |   |   |   |
+| 4 | Set maximum distance  |   |   |   |
+| 5 | Set maximum age  |   |   |   |
+| 6 | Set maximum age  |   |   |   |
+
 [* See sources](../wiki/Sources#project-tech-week-4)
