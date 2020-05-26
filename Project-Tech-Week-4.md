@@ -13,9 +13,10 @@ Linters are used to enforce a specific coding style on the users, which is parti
 
 Enforcing a certain coding style would mean the developers have to adjust to the set rules created in the linter for them to allow to push their code, run their code or have the same visual style of code so the codebase looks uniform and readable for every employee.
 
-This can be intergrated in **My-Dating-App** to ensure I do not make syntactic discrepancies (syntax inconsistency) and ensure that I do write the same style of code. ex. ```4 space tab or 2 space tab```
+This can be intergrated in **My-Dating-App** to ensure I do not make syntactic discrepancies (syntax inconsistency) and ensure that I do write the same style of code. ex. ` `  ` 4 space tab or 2 space tab `  ` ` 
 
 ### Difference Syntax and Stylistic errors
+
 Syntactic errors are rules that are enforced about the syntax writing for example making sure you cannnot save / commit an infinite for-loop.
 
 Stylistic errors are rules that enforce the way your code looks. for example the forever debate of tab or 4 spaces.
@@ -33,6 +34,7 @@ In the case of **My-Dating-App team version** it would be wise to use as it enfo
 I would choose for [ESLint](https://eslint.org/) as it is highly extensible, documented to the teeth and the big boys in this industry are using it. Which is only kudos when you apply for an interview at [Google](https://careers.google.com/locations/amsterdam/).
 
 Also I like how ESLint allows the developer to visually test their rules.
+
 ![image](https://user-images.githubusercontent.com/13199349/82723728-45b7e900-9cd1-11ea-8a31-66bd61ce9225.png)
 
 This also allows me to improve my code style as I didn't really have one and found ESLint confusing as it was highlighting all my code as a warning or worse an error.
@@ -44,6 +46,7 @@ This also allows me to improve my code style as I didn't really have one and fou
 Something I am ashamed to admit, I am a hoarder of extensions of themes. I like to try out many things, and customize such things to my own preferences. ***But does my editor look good? I THINK SOOOO***.
 
 There are a few extensions I install instantaneously when I get a fresh copy of VS Code
+
 * **Auto Rename Tag** _(Quirky HTML extension, allows me to not go back and forth in the tags to change 1 tag)_.
 * **Brackets Pair Colorizer 2** _(Colorizes the brackets, good when you have nested pairs ex: (((){})))_.
 * **Code Time (or WakaTime)** _(registers the amount of time I have been developing)_
@@ -54,6 +57,7 @@ There are a few extensions I install instantaneously when I get a fresh copy of 
 * **Markdown All in One** _(live preview of the md file you editing)_
 
 ... My themes
+
 ![image](https://user-images.githubusercontent.com/13199349/82724940-d397d200-9cd9-11ea-89d8-07ee2b065c1a.png)
 
 Top favourite themes
@@ -72,22 +76,25 @@ Top favourite themes
 I prefer my editor not to be too dark that I cannot read anything but also not be too bright as that feels like stabbing my eyes with knives. Also when I am not working within a folder, VSCode's statusbar will be a yellow hue.
 
 ### Within workspace (folder)
+
 ![image](https://user-images.githubusercontent.com/13199349/82724843-2cb33600-9cd9-11ea-921a-9ac6fa04122a.png)
+
 ### Outside a folder
+
 ![image](https://user-images.githubusercontent.com/13199349/82725472-7b62cf00-9cdd-11ea-8822-db820c16936b.png)
 
 # Requirements List
 
 Requirements for the job story
+
 > `When` I just signed in the dating app, `I want to` set my preferences to show people that fit my taste in movie genres and miscellaneous dating settings, `So I can` join the meat market and find my potentional match or possibly something more.
 
 |   | Must  | Should  | Could  | Won't  |
-|---|---|---|---|---|
+|---|-------|---------|--------|--------|
 | 1 | Set preferences  |   |   |   |
-| 2 | Set minimum age |   |   |   |
+| 2 | Set minimum age  |   |   |   |
 | 3 | Set maximum age  |   |   |   |
 | 4 | Set maximum distance  |   |   |   |
-| 5 | Set maximum age  |   |   |   |
-| 6 | Set maximum age  |   |   |   |
+| 5 | Set preferred sexual pref  |   |   |   |
 
 [* See sources](../wiki/Sources#project-tech-week-4)

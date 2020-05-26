@@ -1,8 +1,6 @@
 # Practicum
 
-## Progressive Enhancement
-
-## Progressive Disclosure
+[Link to progressive enhancement & disclosure](../wiki-bt-dating-app/Project-Tech-Week-2.md)
 
 **_[See sources](../wiki/Sources#frontend-week-2)_**
 

@@ -1,6 +1,6 @@
 Sources that have been used for the dating app.
 
-### setup wiki
+## setup wiki
 * [ajitpradhan27. (2015, 3 juni). Angular Wiki.  Retrieved May 7 2020, from Angular Wiki](https://github.com/angular/angular.js/wiki)
 * [Oosterbaan, F. (2020, 14 april). Femke-ooster/dating-app. Retrieved May 7 2020, from Bronnen](https://github.com/Femke-ooster/dating-app/wiki/Bronnen)
 * [relu91. (2020, March 19). Username mentions on GitHub Wiki Pages · Issue #205 · isaacs/github. Retrieved May 7, 2020, from https://github.com/isaacs/github/issues/205](https://github.com/isaacs/github/issues/205)
@@ -10,7 +10,7 @@ Muy Importante: [add GIF](https://medium.com/@josephcardillo/how-to-add-gifs-to-
    A roundabout way to mention an account on Github (looks like a mention but isn't a mention).
 * Empty line
 
-### Style guide (MOET NOG APA en Link van maken)
+## Style guide (MOET NOG APA en Link van maken)
 
 https://bumble.com/nl/guidelines
 https://brandfolder.com/bumble
@@ -32,19 +32,24 @@ Tinder inc. (2017, March). Tinder web app. Retrieved May 8, 2020, from https://t
 
 Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retrieved May 8, 2020, from https://bumble.com/app/
 
-### Backend week 1
+## Backend week 1
 [expressjs (openJS Foundation). (2020, May 10). Writing middleware for use in Express apps. Retrieved May 11, 2020, from https://expressjs.com/en/guide/writing-middleware.html](https://expressjs.com/en/guide/writing-middleware.html)
 
-### Frontend week 2
+## Frontend week 2
 
 [Haverbeke, M. (2018, November). JavaScript and the Browser :: Eloquent JavaScript. Retrieved May 13, 2020, from https://eloquentjavascript.net/13_browser.html](https://eloquentjavascript.net/13_browser.html)
 
 [Haverbeke, M. (2018, November). JavaScript and the Browser :: Eloquent JavaScript. Retrieved May 13, 2020, from https://eloquentjavascript.net/14_browser.html](https://eloquentjavascript.net/14_browser.html)
 
+## Frontend week 4
+https://eloquentjavascript.net/05_higher_order.html
+https://www.sitepoint.com/higher-order-functions-javascript/
+http://darencard.net/blog/2019-01-25-markdown-embedding-gists/
+https://gist.github.com/dewarian/cbe881bd133efb1064e7f74b865801f9
 
-### Project Tech week 2
+## Project Tech week 2
 
-#### Progressive enhancement
+### Progressive enhancement
 [Klement, A. (2013, November 13). 5 Tips For Writing A Job Story. Retrieved May 11, 2020, from https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9](https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9)
 
 [Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Retrieved 25 May 2020, from https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
@@ -55,7 +60,7 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 
 [Johansson, L.M. (2019, July 5). 3 Layers of Progressive Enhancement. Retrieved 25 May 2020, from https://medium.com/@lunamayjohansson/3-layers-of-progressive-enhancement-84ec77424694](https://medium.com/@lunamayjohansson/3-layers-of-progressive-enhancement-84ec77424694)
 
-#### Progressive disclosure
+### Progressive disclosure
 
 [Amsterdamtips. (2020, February 10). Train Tickets Netherlands［Photograph］. Retrieved from https://www.amsterdamtips.com/train-tickets-netherlands](https://www.amsterdamtips.com/train-tickets-netherlands)
 
@@ -65,7 +70,7 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 
 [Ortega, F. (2018, August 13). Progressive Disclosure: Looking for the Simple inside the Complex •. Retrieved 25 May 2020, from https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/](https://www.silocreativo.com/en/progressive-disclosure-looking-for-the-simple-inside-the-complex/)
 
-### Project Tech Week 4
+## Project Tech Week 4
 
 GENERATE APA
 https://stackoverflow.com/questions/8503559/what-is-linting
