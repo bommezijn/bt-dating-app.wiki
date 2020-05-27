@@ -57,8 +57,8 @@ console.log(ages);
 [HOF by eloquent](https://eloquentjavascript.net/05_higher_order.html)
 
 #### implementation
-
-https://gist.github.com/dewarian/cbe881bd133efb1064e7f74b865801f9.js
-
-
+Builder Pattern
+https://gist.github.com/dewarian/cbe881bd133efb1064e7f74b865801f9
+Implementation of HOF + Looping
+https://gist.github.com/dewarian/e442274e39690a94b195bf136d6cdf45
 [* See sources](../wiki/Sources#frontend-week-4)
