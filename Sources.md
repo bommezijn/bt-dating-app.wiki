@@ -35,6 +35,23 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 ## Backend week 1
 [expressjs (openJS Foundation). (2020, May 10). Writing middleware for use in Express apps. Retrieved May 11, 2020, from https://expressjs.com/en/guide/writing-middleware.html](https://expressjs.com/en/guide/writing-middleware.html)
 
+## backend week 2
+[Eernisse , M. (2011). EJS. Geraadpleegd op 27 mei 2020, van https://ejs.co/](https://ejs.co/)
+
+[Getting Started – Pug. (2013). Geraadpleegd op 27 mei 2020, van https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+
+[Handlebars. (2013). Handlebarsjs. Geraadpleegd op 27 mei 2020, van https://handlebarsjs.com/guide/#what-is-handlebars](https://handlebarsjs.com/guide/#what-is-handlebars)
+
+[Slant. (z.d.-a). Slant - EJS vs PUG. Geraadpleegd op 27 mei 2020, van https://www.slant.co/versus/184/185/~ejs_vs_pug-jade](https://www.slant.co/versus/184/185/~ejs_vs_pug-jade)
+
+[Slant. (z.d.-b). Slant - Handlebars vs EJS. Geraadpleegd op 27 mei 2020, van https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs](https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs)
+
+[Slant. (z.d.-c). Slant - templating engine VueJS. Geraadpleegd op 27 mei 2020, van https://www.slant.co/topics/51/viewpoints/26/~best-javascript-templating-engines~vue-js](https://www.slant.co/topics/51/viewpoints/26/~best-javascript-templating-engines~vue-js)
+
+[Slant. (2020, 27 mei). Slant Comparison list javascript templating engines. Geraadpleegd op 27 mei 2020, van https://www.slant.co/topics/51/~best-javascript-templating-engines#1](https://www.slant.co/topics/51/~best-javascript-templating-engines#1)
+
+[You, E., & VUEJS. (2014). Template Syntax — Vue.js. Geraadpleegd op 27 mei 2020, van https://vuejs.org/v2/guide/syntax.html](https://vuejs.org/v2/guide/syntax.html)
+
 ## Frontend week 2
 
 [Haverbeke, M. (2018, November). JavaScript and the Browser :: Eloquent JavaScript. Retrieved May 13, 2020, from https://eloquentjavascript.net/13_browser.html](https://eloquentjavascript.net/13_browser.html)

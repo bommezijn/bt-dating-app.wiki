@@ -59,11 +59,25 @@ With the assignment templating, I will learn more in-depth about how to use the 
 
 ----
 in the gh-pages repo I switched the _view engine_ to ejs.
+_update 25 May 2020_ Updated master to EJS. I prefer ejs over pug (formerly jade) as it is more to vanilla since pug (formerly jade) has a very different structure.
 
+## Comparison chart*
+|    ➖ ❌ ✅       | PUG  | EJS  | Handlebars  | VUE  |
+|---                 |---   |---   |---          |---   |
+| Clear Syntax       |  ➖ | ➖   |  ✅         | ➖  |
+| Partials           |  ✅ | ❌   |  ✅         | ✅  |
+| Error Handling     |  ❌ | ✅   |  ➖         | ✅     |
+| Logic (ex. for/if) |  ✅ | ✅   |  ❌         | ✅✅✅     |
+| Readability        |  ✅ | ✅   |  ❌         | ✅  |
+| Documentation      |  ✅ | ✅   |  ❌         | ✅  |
+| Ranked by slant    | #1   | #5   |  #2         |  #3  |
 
-2. Then, instead of responding with HTML files (previous week), create views and try to render a page using the templating engine.
+[* See sources](../wiki/Sources#backend-week-2)
 
-3. Render dynamic data using your templating engine.
+1. Then, instead of responding with HTML files (previous week), create views and try to render a page using the templating engine.
+Master branch responds with different page rendered from partials.
+
+2. Render dynamic data using your templating engine.
   Not sure where to start? You can store an array or object on the server and inject the data into the view.
 
 4. Explore the features of the templating engine. Many templating engines have:
