@@ -52,6 +52,8 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 
 [You, E., & VUEJS. (2014). Template Syntax — Vue.js. Geraadpleegd op 27 mei 2020, van https://vuejs.org/v2/guide/syntax.html](https://vuejs.org/v2/guide/syntax.html)
 
+[Ferdinandi, C., (March 9th 2018). The ES6 way to loop through objects with vanilla JavaScript. Geraadpleegd op 27 mei 2020, van https://gomakethings.com/the-es6-way-to-loop-through-objects-with-vanilla-javascript/](https://gomakethings.com/the-es6-way-to-loop-through-objects-with-vanilla-javascript/)
+
 ## Frontend week 2
 
 [Haverbeke, M. (2018, November). JavaScript and the Browser :: Eloquent JavaScript. Retrieved May 13, 2020, from https://eloquentjavascript.net/13_browser.html](https://eloquentjavascript.net/13_browser.html)

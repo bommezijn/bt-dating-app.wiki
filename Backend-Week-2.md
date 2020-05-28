@@ -86,12 +86,14 @@ Master branch responds with different page rendered from partials.
     * mixins; create reusable blocks of HTML
 
 5. Create different partials and lay-outs (includes) for components of your page e.g., header, footer, or a form.
-
+Created, /filter inserts x amount of cards based on the JSON file.
 # Ask yourself upon completion:
+remember to make it meaningful and carefully think about how you structure your data. otherwise you end up having something like my object cards with hidden preferences
 
-* How does express combine the data from the server with the templating?
+* **How does express combine the data from the server with the templating?**
+Express sends data with the template to populate and create the elements with the engine.
+I created a static link to serve the form but also make two cards with data.
 
-    _Your Answer_
 * How do partials work? Can you set-up a folder structure for your component system?
-
-    _Your Answer_
+  Partials can connect via a single line of code (layouts which EJS doesnt have works without linking).
+  APA GEN> https://www.includehelp.com/node-js/ejs-partials.aspx
