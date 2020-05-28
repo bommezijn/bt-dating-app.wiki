@@ -3,7 +3,7 @@
 ## Backend
 + [Week 1](../wiki/Backend-Week-1)
 + [Week 2](../wiki/Backend-Week-2)
-+ [Week 3](../wiki)
++ [Week 3](../wiki/Backend-Week-3)
 + [Week 4](../wiki)
 
 ## frontend
