@@ -5,6 +5,27 @@
 
 # Input
 
+With Express 4.X the bodyParser needs to be defined explicitly
+```jsx
+// ./app.js
+const bodyParser = require('body-parser');
+app.use(bodyParser.urlencoded({extended: true})); //accept any type
+app.use(bodyParser.json()); //parse as json
+```
+
+```jsx
+// ./index.js
+router.post('/filter', function(req, res) {
+  const minAge = req.body.minAge;
+  const maxAge = req.body.maxAge;
+  const distance = req.body.distance;
+  const sexPref = req.body.sexPref;
+  res.render('post', {
+    title: 'sent Data', minAge: minAge, maxAge: maxAge, distance: distance, sexPref: sexPref
+  });
+});
+```
+
 #
 
 ----
