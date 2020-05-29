@@ -64,11 +64,23 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 ## Backend week 3
 # UNFOLD THIS PAGE AND APA THE SHIT OUT OF IT
 https://www.one-tab.com/page/bGdSggD_Sha17eouKJOECA
+https://www.tutorialspoint.com/Types-of-databases  
+https://stackoverflow.com/a/12008719
 
 ## Backend week 4
 # APA THE SHIT OUT OF IT
-https://www.guru99.com/sql-vs-nosql.html
-https://en.wikipedia.org/wiki/NoSQL
+ISSUE: mongoDB property split error https://forums.meteor.com/t/solved-mongo-url-error-cannot-read-property-split-of-null/50563  
+https://mongodb.github.io/node-mongodb-native/api-generated/mongoclient.html  
+https://docs.mongodb.com/guides/cloud/connectionstring/  
+https://docs.mongodb.com/guides/server/drivers/#what-you-ll-need
+https://university.mongodb.com/courses/M001/about?offering_id=M001%2F2020_May_26
+https://www.guru99.com/sql-vs-nosql.html  
+https://en.wikipedia.org/wiki/NoSQL  
+http://mongodb.github.io/node-mongodb-native/3.5/api/Collection.html#findOneAndDelete  
+http://mongodb.github.io/node-mongodb-native/3.5/api/  
+https://www.npmjs.com/package/dotenv  
+https://github.com/motdotla/dotenv-expand/blob/master/test/.env
+
 
 ## Frontend week 2
 

@@ -67,6 +67,8 @@ Therefore my choice goes to _**NoSQL**_ as it is fast, easy to scale and can be 
 | **Clustername**  | bt-dating  |
 | **Username** | _bommezijn_  |
 | **password** | _notGonnaTellYou_  |
+| **url** | _notGonnaTellYou_  |
+
 
 
 [Sources can be found here.](../Wiki/Sources.md#Backend-Week-4)
