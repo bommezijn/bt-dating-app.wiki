@@ -1,5 +1,12 @@
 Sources that have been used for the dating app.
 
+## setup readme
+https://github.com/noffle/ice-box/blob/master/README.md  
+https://github.com/noffle/art-of-readme#readme  
+https://github.com/ai/size-limit#readme  
+https://github.com/matiassingers/awesome-readme
+
+
 ## setup wiki
 * [ajitpradhan27. (2015, 3 juni). Angular Wiki.  Retrieved May 7 2020, from Angular Wiki](https://github.com/angular/angular.js/wiki)
 * [Oosterbaan, F. (2020, 14 april). Femke-ooster/dating-app. Retrieved May 7 2020, from Bronnen](https://github.com/Femke-ooster/dating-app/wiki/Bronnen)
@@ -12,15 +19,15 @@ Muy Importante: [add GIF](https://medium.com/@josephcardillo/how-to-add-gifs-to-
 
 ## Style guide (MOET NOG APA en Link van maken)
 
-https://bumble.com/nl/guidelines
-https://brandfolder.com/bumble
-https://www.reddit.com/r/identifythisfont/comments/b35d90/the_font_used_by_the_bumble_app/
+https://bumble.com/nl/guidelines  
+https://brandfolder.com/bumble  
+https://www.reddit.com/r/identifythisfont/comments/b35d90/the_font_used_by_the_bumble_app/  
 
-https://mstorage-eu1.badoocdn.com/staff.press.resources/c_2O24TBB4aQ6IM44KE3Q8m4e.lRhYUIfG7rHJnp54zpRV8Wl4yCeGiQ/badoo_brand_bible_Badoo_Brand_Bible.pdf
+https://mstorage-eu1.badoocdn.com/staff.press.resources/c_2O24TBB4aQ6IM44KE3Q8m4e.lRhYUIfG7rHJnp54zpRV8Wl4yCeGiQ/badoo_brand_bible_Badoo_Brand_Bible.pdf  
 
-https://www.elitedating.nl
-https://www.elitedating.nl/static/affinitas-runway-ng-master-806/images/locale/nl_NL/logo.svg
-https://www.datingsitekeuze.nl/blog/beste-dating-apps/
+https://www.elitedating.nl 
+https://www.elitedating.nl/static/affinitas-runway-ng-master-806/images/locale/nl_NL/logo.svg  
+https://www.datingsitekeuze.nl/blog/beste-dating-apps/  
 
 <!-- Make clickable links of it -->
 
@@ -53,6 +60,15 @@ Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retri
 [You, E., & VUEJS. (2014). Template Syntax — Vue.js. Geraadpleegd op 27 mei 2020, van https://vuejs.org/v2/guide/syntax.html](https://vuejs.org/v2/guide/syntax.html)
 
 [Ferdinandi, C., (March 9th 2018). The ES6 way to loop through objects with vanilla JavaScript. Geraadpleegd op 27 mei 2020, van https://gomakethings.com/the-es6-way-to-loop-through-objects-with-vanilla-javascript/](https://gomakethings.com/the-es6-way-to-loop-through-objects-with-vanilla-javascript/)
+
+## Backend week 3
+# UNFOLD THIS PAGE AND APA THE SHIT OUT OF IT
+https://www.one-tab.com/page/bGdSggD_Sha17eouKJOECA
+
+## Backend week 4
+# APA THE SHIT OUT OF IT
+https://www.guru99.com/sql-vs-nosql.html
+https://en.wikipedia.org/wiki/NoSQL
 
 ## Frontend week 2
 

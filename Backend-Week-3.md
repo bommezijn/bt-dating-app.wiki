@@ -26,8 +26,6 @@ router.post('/filter', function(req, res) {
 });
 ```
 
-#
-
 ----
 CRUD for preferences
 
@@ -35,3 +33,7 @@ create: object of filter to filter through users
 read: retrieve object of users after filter
 update: update object of filter
 delete:
+
+# Sources
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+[* See sources](../wiki/Sources#backend-week-3)
