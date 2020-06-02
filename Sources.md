@@ -31,13 +31,13 @@ https://www.datingsitekeuze.nl/blog/beste-dating-apps/
 
 <!-- Make clickable links of it -->
 
-Brand Palettes. (n.d.). Brandpalettes Tinder Color Codes. Retrieved May 8, 2020, from https://brandpalettes.com/tinder-color-codes/
+[Brand Palettes. (n.d.). Brandpalettes Tinder Color Codes. Retrieved May 8, 2020, from https://brandpalettes.com/tinder-color-codes/](https://brandpalettes.com/tinder-color-codes/)
 
-J. (2018, November 9). bumble color codes. Retrieved May 8, 2020, from https://brandpalettes.com/bumble-color-codes/
+[J. (2018, November 9). bumble color codes. Retrieved May 8, 2020, from https://brandpalettes.com/bumble-color-codes/](https://brandpalettes.com/bumble-color-codes/)
 
-Tinder inc. (2017, March). Tinder web app. Retrieved May 8, 2020, from https://tinder.com/app/recs
+[Tinder inc. (2017, March). Tinder web app. Retrieved May 8, 2020, from https://tinder.com/app/recs](https://tinder.com/app/recs)
 
-Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retrieved May 8, 2020, from https://bumble.com/app/
+[Bumble Trading Inc. (2019, December). Bumble - Date, Meet, Network Better. Retrieved May 8, 2020, from https://bumble.com/app/](https://bumble.com/app/)
 
 ## Backend week 1
 [expressjs (openJS Foundation). (2020, May 10). Writing middleware for use in Express apps. Retrieved May 11, 2020, from https://expressjs.com/en/guide/writing-middleware.html](https://expressjs.com/en/guide/writing-middleware.html)
@@ -69,7 +69,7 @@ https://stackoverflow.com/a/12008719
 
 ## Backend week 4
 # APA THE SHIT OUT OF IT
-ISSUE: mongoDB property split error https://forums.meteor.com/t/solved-mongo-url-error-cannot-read-property-split-of-null/50563  
+!IMPORTANT ISSUE: mongoDB property split error https://forums.meteor.com/t/solved-mongo-url-error-cannot-read-property-split-of-null/50563  
 https://mongodb.github.io/node-mongodb-native/api-generated/mongoclient.html  
 https://docs.mongodb.com/guides/cloud/connectionstring/  
 https://docs.mongodb.com/guides/server/drivers/#what-you-ll-need
@@ -79,8 +79,27 @@ https://en.wikipedia.org/wiki/NoSQL
 http://mongodb.github.io/node-mongodb-native/3.5/api/Collection.html#findOneAndDelete  
 http://mongodb.github.io/node-mongodb-native/3.5/api/  
 https://www.npmjs.com/package/dotenv  
-https://github.com/motdotla/dotenv-expand/blob/master/test/.env
+https://github.com/motdotla/dotenv-expand/blob/master/test/.env  
+https://stackoverflow.com/questions/9781218/how-to-change-node-jss-console-font-color  
+https://stackoverflow.com/questions/48978222/get-values-of-checked-radio-button-with-post-request-in-node-js 
+https://docs.mongodb.com/manual/crud/#read-operations  
+https://jsdoc.app/tags-inline-link.html  
 
+https://stackoverflow.com/a/32170615  
+
+https://dev.to/lenmorld/rest-api-with-mongodb-atlas-cloud-node-and-express-in-10-minutes-2ii1
+dev.to/lenmorld continuation of why the callbacks are hell. https://dev.to/amberjones/how-to-escape-callback-hell-with-javascipt-promises-42d0
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
+RESOURCE FOR GENRES https://en.pathe.nl/films/verwacht
+
+### EXTRA: calculate the distance of two people by using HTML5 GEOLOCATION API
+https://stackoverflow.com/questions/13840516/how-to-find-my-distance-to-a-known-location-in-javascript
+https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API  
+[shoutout to @sjagoori for sharing this with me](github.com/sjagoori)  
+> Does require the user to open up their location to the node application!
+
+```navigator.geolocation.getCurrentPosition((position, err) =>{ console.log(position) })```
 
 ## Frontend week 2
 
