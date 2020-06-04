@@ -6,6 +6,10 @@
 # Input
 
 With Express 4.X the bodyParser needs to be defined explicitly
+
+Example of parsing database data from Express to the webpage.
+Send data to /updateUser && render /user page.
+Give it
 ```jsx
 // ./app.js
 const bodyParser = require('body-parser');
@@ -15,25 +19,35 @@ app.use(bodyParser.json()); //parse as json
 
 ```jsx
 // ./index.js
-router.post('/filter', function(req, res) {
-  const minAge = req.body.minAge;
-  const maxAge = req.body.maxAge;
-  const distance = req.body.distance;
-  const sexPref = req.body.sexPref;
-  res.render('post', {
-    title: 'sent Data', minAge: minAge, maxAge: maxAge, distance: distance, sexPref: sexPref
+  router.post('/updateUser', (req, res, next) => {
+    const item = {
+      name: req.body.name,
+      age: req.body.age,
+      gender: req.body.gender,
+    };
+    const id = req.body.id;
+    dbCollection.updateOne({'_id': new ObjectId(id)}, {$set: item}, (err, result) => {
+      if (err) throw err;
+      console.log(`User ${req.body.id} updated`);
+      dbCollection.find().toArray((err, result) => {
+        if (err) throw err;
+        res.render('./user', {
+          allUsers: result,
+        });
+      });
+    });
   });
-});
 ```
 
 ----
 CRUD for preferences
 
-create: object of filter to filter through users
-read: retrieve object of users after filter
-update: update object of filter
-delete:
+|  |  |
+|---|---|
+|**create**|object of filter to filter through users|
+|**read**|retrieve object of users after filter|
+|**update**|update object of filter|
+|**delete**|delete a preference from preferences array|
 
 # Sources
-https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
 [* See sources](../wiki/Sources#backend-week-3)

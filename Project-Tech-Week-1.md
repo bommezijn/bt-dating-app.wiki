@@ -1,4 +1,4 @@
-## To Do assignments
+# Assignments
 
 - [x] [Markdown tutorial until 'Congratulations'](https://www.markdowntutorial.com/).
 - [x] [Katacoda Learn Git](https://www.katacoda.com/courses/git).
@@ -20,27 +20,40 @@ Basics of git commit via command line. Learning the CLI before using a GUI helps
 # Homework
 
 ## Ideas
+![](https://user-images.githubusercontent.com/13199349/83764035-b79d1480-a679-11ea-9733-c8678e58efd4.jpg)
 
 ## Github - Octocat
 
-Followed the getting started Octocat assignment, it was doable, mainly because I have some prior experience with Git and Github. I was stuck on assignment seven because of how Github worded that assignment about finding/creating a file. But in all honesty, I prefer to use Gitkraken or Git via VS Code to do all the 'working' and check or create issues via the web interface of Github.
+Followed the getting started Octocat assignment, it was doable, mainly because I have some prior experience with Git and Github. I was stuck on the seventh assignment seven because of how Github worded that assignment about finding/creating a file. In all honesty, I prefer to use Gitkraken or Git via VS-Code to do all the 'working' and check or create issues via Github's web interface.
 
 ## Research
 Research existing dating (matching) sites and create an overview of the characteristics. The goal is to perform a contextual analysis that gives me inspiration, insights, and design patterns that I can use in my project.
 
+### TL;DR
+
+The dating apps that I have been researching are relatively the same, but their crucial user interaction and experiences were different.
+
+I have tried to research different experiences to do concise research for my dating feature.
+
 ### Benchmark
 
-[link to benchmark method card](https://cmdmethods.nl/cards/library/benchmark-creation)
-| Naam | keywords  |
+[benchmark method card by cmdmethods](https://cmdmethods.nl/cards/library/benchmark-creation)
+| Name | keywords  |
 |---|---|
 | [Tinder](https://tinder.com/?lang=nl)  |Swipe City, Most popular, Quick   |
-| [Hot or Not](https://hotornot.com/)  |Van Vorige eeuw, Via russische platformen, Voorganger tinder   |
-| [OkCupid](https://www.okcupid.com/)  |Focusses on all kinds of genders, sexuality and questions   |
-| [Badoo](https://badoo.com/nl/)  |Internationale variant Hot or Not, parent company   |
-| [EliteDating](https://relatie.elitedating.nl/)  |Daten voor eliten?, series, pay to see images, voor singles met niveau   |
-| [Bumble](https://bumble.com/nl/)  |Dames praten eerst, populair geworden sinds 2017, nu meer dan eaten (Date, Bizz en BFF)  |
+| [Hot or Not](https://hotornot.com/)  |Previous generation, Via Russian platforms, predecessor tinder   |
+| [OkCupid](https://www.okcupid.com/)  |Focusses on all kinds of genders, sexuality, and questions   |
+| [Badoo](https://badoo.com/nl/)  |International variant Hot or Not, the parent company of Hot or Not  |
+| [EliteDating](https://relatie.elitedating.nl/)  |Dating for elities?, Serious, pay to see images, 'voor singles met niveau'   |
+| [Bumble](https://bumble.com/nl/)  | Girls have to initiate the conversation, popular since 2017, Can also be used for business and finding friends  |
 
 #### User Intentions
+
+A list of intentions a user can have in their mind when they are on one of the dating apps mentioned above.
+
+Also listed will be a table of possible user sexual preferences. 
+Note: These are the most common preferences; It is not a full list of sexual preferences.
+
 * To have fun in the sheets ;)
 * To date
 * long term relationships
@@ -51,11 +64,12 @@ Research existing dating (matching) sites and create an overview of the characte
 * To find an intellectual of your standard
 * To find someone to pay for your needs
 * =====
-* Overview user activity
-* Data analysis to market. (Imagine it like you are creating a dating app and want to see which hole isn't filled yet)
+    * Overview user activity
+    * Data analysis to market.  
+   *The analysis of the competitors in the dating app market to see which niche the company can fill. Probing these dating apps is done by, E.g., data-analysts, Sexologists, and psychological scientists.*
 
-#### User Intentions
-| User 1  | Searches  | User 2  |
+
+| User 1  | Searches for | User 2  |
 |---|---|---|
 |Man   | > \|\| < | Vrouw   |
 |Man   | > \|\| < | man     |
@@ -69,6 +83,10 @@ Research existing dating (matching) sites and create an overview of the characte
 |Pan   | > \|\| < | Pan     |
 
 #### User actions
+
+The vast plethora of actions a user can do in the dating apps researched. The user of the dating apps does the activities.
+below mentioned the most crucial user actions
+
 * Register
 * Login
 * Fill profile
@@ -85,7 +103,8 @@ Research existing dating (matching) sites and create an overview of the characte
 * Play games
 
 ### Styleguide
-** As visual as possible**
+
+The collection of visual styles that are used by the dating apps investigated. Structured as following; logo(s), visual elements,  Fonts, and color palette(s).
 
 - [x] Logo(s)
 - [x] Color Palette(s)

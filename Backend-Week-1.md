@@ -10,7 +10,7 @@
 *Node runs a single-threaded JS engine (specifically google V8 engine) outside a browser. It does this in an async way, which means it continues its jobs and will reply back when it receives an answer.  And `require` is a preinstalled module from Node which loads another module on the server by linking the path to the module with a variable to access the module functionalities*
 * **What's the difference between dependencies and devDependencies?**
 *One is for running the program while the other is for developing the program but is not needed in prod.*
-* **What are the differences between global and local dependencies?**
+* **What are the differences between global and local dependencies?** 
 *Global dependencies will be installed on the machine while local is just for that project it is installed in.*
 * **What tasks can you run with npm run scripts?**
 *`npm run scripts` runs the scripts object from `package.json`. Scripts that you would run often and want it to be quickly accessible. ex: `npm run devstart` in my project runs `nodemon ./bin/www`.*

@@ -62,7 +62,7 @@ Therefore my choice goes to _**NoSQL**_ as it is fast, easy to scale and can be 
 
 ### Connect
 
-|   |   |
+| Key  |  Value |
 |---|---|
 | **Clustername**  | bt-dating  |
 | **Username** | _bommezijn_  |
