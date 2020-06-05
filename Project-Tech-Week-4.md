@@ -94,7 +94,15 @@ Requirements for the job story
 | 1 | Set preferences  |   |   |   |
 | 2 | Set minimum age  |   |   |   |
 | 3 | Set maximum age  |   |   |   |
-| 4 | Set maximum distance  |   |   |   |
+| 4 |  |  Set maximum distance  |   |   |
 | 5 | Set preferred sexual pref  |   |   |   |
+| 6 | Set movie preferences |   |   |   |
+| 7 |  |   | Set up biography  |   |
+| 8 |  |   | Insert profile photos  | swipe limitations  |
+| 9 |  |  Update user profile  |  |   |
+| 1o |  |   | Registration system  |   |
+| 11 |  |   |   | Paid interaction  |
+| 12 |  |   | Video call  |   |
+| 13 |  |   | Minigames to play with match  |   |
 
 [* See sources](../wiki/Sources#project-tech-week-4)

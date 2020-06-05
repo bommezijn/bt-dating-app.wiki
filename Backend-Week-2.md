@@ -45,7 +45,7 @@ Learn about URL's, Queries, and parameters to do some dynamic routing.
 
 I got it working with an example from digitalocean about receiving images based on the URL you are giving.
 
-17 mei 
+17 may 
 https://www.digitalocean.com/community/tutorials/nodejs-res-object-in-expressjs
 https://expressjs.com/en/api.html#res.type
 https://www.hostingadvice.com/how-to/nodejs__dirname/
@@ -90,9 +90,9 @@ We created/filter inserts x amount of cards based on the JSON file.
 # Ask yourself upon completion:
 remember to make it meaningful and carefully think about how you structure your data. otherwise, you end up having something like my object cards with hidden preferences
 
-* **How does express combine the data from the server with the templating?**
+* **How does express combine the data from the server with the templating?**  
 Express sends data with the template to populate and create the elements with the engine.
 I created a static link to serve the form but also make two cards with data.
 
-* How do partials work? Can you set-up a folder structure for your component system?
+* How do partials work? Can you set-up a folder structure for your component system?  
  Partials can connect via a single line of code (layouts which EJS doesn't have works without linking).
