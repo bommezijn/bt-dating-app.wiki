@@ -7,7 +7,7 @@
 + [Input](../wiki/Backend-Week-3)
 + [Connect, Storage & Session](../wiki/Backend-week-4)
 
-## frontend
+## FFrontend
 + [Progressive Enhancement & Disclosure](../wiki/Frontend-week-2)
 + [Week 3](../wiki/Frontend-week-3)
 + [Week 4](../wiki/Frontend-week-4)
