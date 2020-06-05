@@ -17,7 +17,6 @@
 + [Research](../wiki/Project-Tech-Week-1)
 + [wireframes & wireflow](../wiki/Wires)
 + [Codeplan](../wiki/codeplan)
-+ [Progressive Enchancement & disclosure](../wiki/Project-Tech-Week-2)
 + [Job Stories](../wiki/Project-Tech-Week-3)
 + [My setup](../wiki/Project-Tech-Week-4)
 + [Requirements List](../wiki/Project-Tech-Week-4#requirements-list)
