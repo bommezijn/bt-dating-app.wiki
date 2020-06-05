@@ -1,22 +1,23 @@
 ## **[Home](../wiki)**
 
 ## Backend
-+ [Week 1](../wiki/Backend-Week-1)
-+ [Week 2](../wiki/Backend-Week-2)
-+ [Week 3](../wiki/Backend-Week-3)
-+ [Week 4](../wiki)
++ [Package & Serve](../wiki/Backend-Week-1)
++ [Query & Templating](../wiki/Backend-Week-2)
++ [Input](../wiki/Backend-Week-3)
++ [Connect, Storage & Session](../wiki/Backend-week-4)
 
 ## frontend
-+ [Week 2](../wiki/Frontend-week-2)
++ [Progressive Enhancement & Disclosure](../wiki/Frontend-week-2)
 + [Week 3](../wiki/Frontend-week-3)
 + [Week 4](../wiki/Frontend-week-4)
-+ [Week 5](../wiki/Frontend-week-5)
++ [JavaScript Concepts](../wiki/Frontend-week-5)
 
 ## Project Tech
 + [Research](../wiki/Project-Tech-Week-1)
++ [wireframes & wireflow](../wiki/Wires)
++ [Codeplan](../wiki/codeplan)
 + [Progressive Enchancement & disclosure](../wiki/Project-Tech-Week-2)
 + [Job Stories](../wiki/Project-Tech-Week-3)
-+ [wireframes & wireflow](../wiki/Wires)
 + [Requirements List](../wiki/Project-Tech-Week-4#requirements-list)
 
 [Sources](./Sources)
