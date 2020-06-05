@@ -5,6 +5,20 @@
 - [x] 3. improve *dev experience* (install nodemon)
 - [x] 4. Create runscripts (run, serve, build
 
+**Installed packages**
+  * dependencies
+    * assert
+    * body-parser
+    * dotenv
+    * dotenv-expand
+    * express
+    * express-session
+    * mongodb
+  * devdependencies
+    * eslint
+    * esling-config-google
+    * nodemon
+    
 ## Q/A Ask yourself upon completion:
 * **How does `require` work under the hood?**
 *Node runs a single-threaded JS engine (specifically google V8 engine) outside a browser. It does this in an async way, which means it continues its jobs and will reply back when it receives an answer.  And `require` is a preinstalled module from Node which loads another module on the server by linking the path to the module with a variable to access the module functionalities*
