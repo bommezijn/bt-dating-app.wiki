@@ -178,6 +178,10 @@ these two links are a couple
 https://www.youtube.com/watch?v=-JcgwLIh0Z4
 https://github.com/mschwarzmueller/nodejs-basics-tutorial/blob/master/09-mongodb/routes/index.js
 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+https://towardsdatascience.com/javascript-execution-context-and-hoisting-c2cc4993e37d
+https://www.google.com/search?q=prototypes+in+javascript&oq=prototypes+i&aqs=chrome.1.69i57j0l7.5819j0j7&sourceid=chrome&ie=UTF-8
+https://medium.com/@JeffLombardJr/understanding-foreach-map-filter-and-find-in-javascript-f91da93b9f2c
 
 ```
 ### EXTRA: calculate the distance of two people by using HTML5 GEOLOCATION API
