@@ -247,8 +247,6 @@ The usable layer focusses on the usability of the feature and enhancing it. Enha
 
 The pleasurable layer, the creme de la creme, making it pleasurable. It focusses on the pleasure part of the UX. in this stage; you add JS, animations, and other functions that improve the experience. An example would be _saving on change_. This would allow the user only to have to type the change and not physically send it themselves.
 
-----
-
 #### Context of BT-Dating-App
 
 In the context of the dating app, how does it provide the best possible experience for all devices and all internet speeds?
