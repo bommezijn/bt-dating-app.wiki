@@ -1,5 +1,5 @@
 # The different concepts of JavaScript and my understanding of those.
->The following topics will be explained with my current understanding and examples of said concepts.
+>The following topics will be explained with my current research and understanding and examples of said concepts.
 1. [Scope](../wiki/Frontend-A1#Scope)
 2. [Context](../wiki/Frontend-A1#Context)
 3. [Closure](../wiki/Frontend-A1#Closure)
