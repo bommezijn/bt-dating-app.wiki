@@ -4,8 +4,8 @@
 2. [Context](../wiki/Frontend-A1#Context)
 3. [Closure](../wiki/Frontend-A1#Closure)
 4. [Hoisting](../wiki/Frontend-A1#Hoisting)
-5. [Progressive Enhancement](../wiki/Frontend-A1#Progressive Enhancement)
-6. [Progressive Disclosure](../wiki/Frontend-A1#Progressive Disclosure)
+5. [Progressive Enhancement](../wiki/Frontend-A1#progressive-enhancement)
+6. [Progressive Disclosure](../wiki/Frontend-A1#Progressive-disclosure)
 7. [Sources](../wiki/Frontend-A1#Sources)
 
 ## Concepts
