@@ -1,16 +1,16 @@
 # The different concepts of JavaScript and my understanding of those.
 >The following topics will be explained with my current understanding and examples of said concepts.
-1. [Scope]()
-2. [Context]
-3. [Closure]()
-4. [Hoisting]()
-5. [Progressive Enhancement]()
-6. [Progressive Disclosure]()
-7. [Sources]()
+1. [Scope](../wiki/Frontend-A1#Scope)
+2. [Context](../wiki/Frontend-A1#Context)
+3. [Closure](../wiki/Frontend-A1#Closure)
+4. [Hoisting](../wiki/Frontend-A1#Hoisting)
+5. [Progressive Enhancement](../wiki/Frontend-A1#Progressive Enhancement)
+6. [Progressive Disclosure](../wiki/Frontend-A1#Progressive Disclosure)
+7. [Sources](../wiki/Frontend-A1#Sources)
 
 ## Concepts
 
-### 🔍Scope
+### Scope
 Most likely one of the more difficult concepts to comprehend in JavaScript.
 
 The scope is the accessibility of functions, objects, and variables in some parts of the code during runtime. 'Simply' said, scope determines the visibility of variables and other resources in areas of your code.
@@ -87,6 +87,8 @@ The lexical scope is simply said a nested function scope. The inner functions ha
 
 But don't forget, this is a one way commute, variables declared in the child scope cannot be accessed by its parents
   ([read more about execution context](/wiki/Frontend-A1#Context))
+
+----
 
 ### Context
 As explained above, the scope is about the visibility of variables, but as I've mentioned in lexical scoping '...lexically bound to the execution context of their parent'. But what is context and are there other contexts besides the execution context?
@@ -166,6 +168,7 @@ After the creation phase it assigns the variables to the parameters and returns 
 | user: `Object{Nathan...}` |
 | likedUser: `Object{Nadine...}` |
 
+----
 
 ### Closure
 
@@ -186,6 +189,8 @@ function init() {
 init();
 ```
 
+----
+
 ### Hoisting
 
 Hoisting can be explained in two ways, 1. easy surface level way or 2. The in-depth explanation with contexts.
@@ -203,6 +208,8 @@ name = 'jan'
 ```
 
 Eventhough some explain it as a mechanism that is moved ontop of their respective scope before code execution, it does not mean that the entirety of the varaible or function is moved but just the declaration. The assignment is kept on its original place.
+
+----
 
 ### Progressive Enhancement
 Progressive Enhancement is a  methodology that allows web developers to concentrate on building the best possible website while balancing issues inherent in those websites being accessed by multiple unknown user-agents(Dwyer, 2009).
@@ -240,6 +247,8 @@ The usable layer, focusses on the usability of the feature and enhancing it. Enh
 
 The pleasurable layer, the creme de la creme, making it pleasurable. It focusses on the pleasure part of the UX. in this stage you add JS, animations and other functions that improve the experience. An example would be _saving on change_. This would allow the user to only have to type the change and not physically send it themselves.
 
+----
+
 #### Context of BT-Dating-App
 
 In the context of the dating app, how does it provide the best possible experience for all devices and all internet speeds.
@@ -248,6 +257,8 @@ In the context of the dating app, how does it provide the best possible experien
 My feature specifically, filtering on genre preferences should be a form with input and a submit button without any styling, when submitted it posts a request and responds with a list of users matching the filter.
 2. The form should be visually consistent with the styleguide, can be hidden and shown whenever desired, the users are presented in a visually pleasant way that is easily readable without too much scrolling.
 3. When Javascript enters the game it should make the user experience even more pleasurable, the user wont have to submit anymore, but when selecting a genre it saves the preference and already shows the list of people matching the filter.
+
+----
 
 ### Progressive Disclosure 
 
@@ -263,9 +274,10 @@ Probably in my opinion the easiest way to explain **Progressive Disclosure** is 
 
 ![](https://user-images.githubusercontent.com/799683/28683839-1e6314ca-72d0-11e7-98f6-0b99587635f0.png)
 
+----
 
 
-# Sources
+## Sources
 > Written in APA 7th edition
 
 Ahmed, H. (2017, February 15). Understanding scope in javascript. Scotch.Io. https://scotch.io/tutorials/understanding-scope-in-javascript
