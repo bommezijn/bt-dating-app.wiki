@@ -86,7 +86,7 @@ Statements such as if (block), switch (condition), for, and while (loops) don't 
 The lexical scope is simply said a nested function scope. The inner functions have access to variables and other resources of their parent scope. Child functions are thus lexically bound to the execution context of their parent.
 
 But don't forget, this is a one-way commute, variables declared in the child scope cannot be accessed by its parents
-  ([read more about execution context](/wiki/Frontend-A1#Context))
+  ([read more about execution context](../wiki/Frontend-A1#Context))
 
 ----
 
