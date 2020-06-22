@@ -7,7 +7,6 @@
 5. [Progressive Enhancement](../wiki/Frontend-A1#progressive-enhancement)
 6. [Progressive Disclosure](../wiki/Frontend-A1#Progressive-disclosure)
 7. [Sources](../wiki/Frontend-A1#Sources)
-
 ## Concepts
 
 ### Scope
