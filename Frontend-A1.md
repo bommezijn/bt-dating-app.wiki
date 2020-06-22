@@ -85,7 +85,7 @@ Statements such as if (block), switch (condition), for, and while (loops) don't 
 The lexical scope is simply said a nested function scope. The inner functions have access to variables and other resources of their parent scope. Child functions are thus lexically bound to the execution context of their parent.
 
 But don't forget, this is a one-way commute, variables declared in the child scope cannot be accessed by its parents
-  ([read more about execution context](/wiki/Frontend-A1#Context))
+  ([read more about execution context](../wiki/Frontend-A1#Context))
 
 ----
 
@@ -245,8 +245,6 @@ The functional layer consists and focusses on the semantic usage and concrete st
 The usable layer focusses on the usability of the feature and enhancing it. Enhancement should add to the usability of the feature. Examples of such are `:hover :focus` but also basic styling.
 
 The pleasurable layer, the creme de la creme, making it pleasurable. It focusses on the pleasure part of the UX. in this stage; you add JS, animations, and other functions that improve the experience. An example would be _saving on change_. This would allow the user only to have to type the change and not physically send it themselves.
-
-----
 
 #### Context of BT-Dating-App
 
