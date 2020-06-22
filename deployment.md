@@ -56,7 +56,10 @@ deploy:
 [Drone.io](https://drone.io/)  
 
 ## Sources
-https://docs.travis-ci.com/user/status-images/
-https://docs.travis-ci.com/user/deployment/heroku/
-https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci
-https://docs.travis-ci.com/user/tutorial/
+https://docs.travis-ci.com/user/status-images/  
+https://docs.travis-ci.com/user/deployment/heroku/  
+https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci  
+https://docs.travis-ci.com/user/tutorial/  
+https://docs.travis-ci.com/user/deployment/heroku/  
+https://dev.to/theloneking/deploy-a-node-app-to-heroku-using-travis-ci-37bh  
+https://docs.travis-ci.com/user/deployment-v2/providers/heroku/
